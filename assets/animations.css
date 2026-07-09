@@ -1,0 +1,21 @@
+.fade-up {
+
+opacity:0;
+
+transform:
+translateY(24px);
+
+transition:
+900ms var(--ease);
+
+}
+
+
+.fade-up.visible {
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
